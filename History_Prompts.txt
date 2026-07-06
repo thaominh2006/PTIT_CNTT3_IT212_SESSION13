@@ -1,0 +1,210 @@
+﻿===================================================================
+LICH SU PROMPT - BAI TAP: THIET KE HE THONG QUAN LY CHUOI PHONG HAT
+KARAOKE (KARAOKE BOOKING & POS)
+Sinh vien: Do Thao Minh - MSSV: B24DTCN140 - Lop: Rikkei/PTIT615
+Cong cu su dung: Claude (Anthropic)
+===================================================================
+Ghi chu: File nay chi liet ke cac prompt (cau lenh) da gui cho AI,
+theo dung thu tu thoi gian, khong bao gom cau tra loi cua AI.
+
+
+--- BUOC 1: XAC DINH BOI CANH VA VAI TRO CHO AI ---
+
+
+Prompt 1:
+Ban dong vai la mot IT Consultant va System Analyst co kinh nghiem
+tren 10 nam trong linh vuc xay dung phan mem quan ly cho chuoi dich
+vu (F&B, giai tri). Toi can ban giup thiet ke he thong cho de tai
+"Quan ly chuoi phong hat Karaoke (Karaoke Booking & POS)". Truoc khi
+lam bat cu tai lieu nao, hay hoi lai toi nhung cau can thiet de hieu
+ro pham vi nghiep vu (quy mo chuoi, co ban online booking khong, co
+tich hop POS gọi mon khong, co bao nhieu loai nguoi dung).
+
+
+Prompt 2:
+He thong se phuc vu mot chuoi karaoke co nhieu chi nhanh. Khach hang
+co the dat phong truoc qua app/web, ngoai ra le tan van nhan dat
+phong truc tiep tai quay. Trong luc hat, khach co the goi do an/thuc
+uong (F&B) va tinh chung vao hoa don khi thanh toan. He thong can it
+nhat 3 phan he va it nhat 3 doi tuong nguoi dung khac nhau. Dua tren
+thong tin nay, hay de xuat danh sach cac phan he (module) chinh va
+danh sach actor phu hop, trinh bay duoi dang bang, chua viet chi tiet
+tinh nang voi.
+
+
+--- BUOC 2: THAO LUAN VA CHOT KIEN TRUC NGHIEP VU ---
+
+
+Prompt 3:
+Toi thay de xuat 4 module (Dat phong, POS goi mon, Thanh toan & Hoa
+don, Quan tri & Bao cao) va 4 actor (Khach hang, Le tan, Nhan vien
+phuc vu, Quan ly chi nhanh) la hop ly, giu nguyen huong nay. Nhung
+hay bo sung ro hon vai tro cua "Nhan vien phuc vu": ho khong dat
+phong ma chi nhan don tu POS va cap nhat trang thai mon (dang pha
+che, da phuc vu). Hay viet lai bang actor - vai tro - quyen han chinh
+cho ro rang hon.
+
+
+Prompt 4:
+Bay gio hay viet phan "Muc tieu he thong" va "Pham vi du an (Scope)"
+cho tai lieu SRS, neu ro rang gioi han la khong xu ly dat ve/hoa don
+dien tu ket noi co quan thue, khong lam chatbot AI, tap trung vao
+nghiep vu dat phong va goi mon F&B.
+
+
+--- BUOC 3: XAY DUNG USER STORIES THEO TUNG ACTOR ---
+
+
+Prompt 5:
+Hay viet User Stories theo dinh dang "La [actor], toi muon [hanh
+dong] de [loi ich]" cho actor Khach hang, it nhat 5 user story, bao
+gom ca truong hop huy/doi lich dat phong.
+
+
+Prompt 6:
+Tiep tuc viet User Stories cho actor Le tan, chu y them tinh huong
+xu ly khach walk-in khong dat truoc va tinh huong ap dung khuyen mai
+luc thanh toan.
+
+
+Prompt 7:
+Viet User Stories cho actor Nhan vien phuc vu va actor Quan ly chi
+nhanh. Voi Quan ly chi nhanh, nho them user story ve xem bao cao
+doanh thu theo chi nhanh va theo khung gio.
+
+
+Prompt 8:
+Sau khi xem lai toan bo User Stories, toi thay dang thieu truong hop
+"phong dang duoc don dep sau khi khach check-out" truoc khi co the
+xep cho khach moi. Hay bo sung trang thai phong (vi du: Trong, Da dat,
+Dang su dung, Dang don dep) va dieu chinh lai User Story cua Le tan
+cho phu hop voi cac trang thai nay.
+
+
+--- BUOC 4: DAC TA CHUC NANG CHI TIET (FUNCTIONAL REQUIREMENTS) ---
+
+
+Prompt 9:
+Dua tren 4 module va User Stories da chot, hay viet chi tiet Yeu cau
+chuc nang (Functional Requirements) cho tung module, danh ma so kieu
+FR-01, FR-02..., moi FR co mo ta ngan gon va actor lien quan, trinh
+bay dang bang.
+
+
+Prompt 10:
+Trong module Thanh toan & Hoa don, hay tach ro FR ve "tinh tien
+phong theo gio" va FR ve "gop hoa don F&B vao hoa don phong", vi hai
+cai nay dang bi gop chung mot dong, kho theo doi khi lam thiet ke co
+so du lieu sau nay.
+
+
+Prompt 11:
+Hay bo sung them phan Yeu cau phi chuc nang (Non-functional
+Requirements): hieu nang (thoi gian phan hoi dat phong), bao mat
+(phan quyen theo vai tro), kha nang mo rong (them chi nhanh moi
+khong sua code), va do tin cay (khong cho hai khach dat trung mot
+phong cung khung gio).
+
+
+--- BUOC 5: THIET KE SO DO USE CASE ---
+
+
+Prompt 12:
+Bay gio hay ve So do Use Case bang Mermaid cho toan bo he thong, gom
+4 actor va cac use case theo tung module da liet ke o Buoc 3. Nhom
+cac use case theo module bang subgraph de de nhin, va the hien quan
+he include/extend o nhung cho hop ly (vi du: "Lap hoa don" include
+"Xem hoa don tam tinh").
+
+
+Prompt 13:
+So do Use Case dang thieu quan he giua "Dat phong truc tuyen" va
+"Xem phong trong theo khung gio" - hai cai nay phai la include vi
+khong the dat phong ma khong kiem tra phong trong truoc. Ngoai ra
+actor "Nhan vien phuc vu" dang chi co 1 use case, hay kiem tra lai
+xem co thieu use case "Tao don goi mon tai phong" khong vi thuc te
+nhan vien co the ghi order truc tiep khi khach khong dung app.
+
+
+--- BUOC 6: THIET KE CO SO DU LIEU (ERD) ---
+
+
+Prompt 14:
+Tu cac Functional Requirements va User Stories o tren, hay de xuat
+danh sach cac bang du lieu (entity) can thiet cho he thong, kem cac
+truong (field) chinh va khoa chinh/khoa ngoai, chua can ve so do voi,
+trinh bay dang danh sach de toi review truoc.
+
+
+Prompt 15:
+Danh sach entity on rồi, nhung thieu bang PROMOTION (khuyen mai) va
+thieu lien ket giua BOOKING va PROMOTION. Ngoai ra bang ORDER can co
+them staff_id de biet nhan vien nao xu ly don, va INVOICE can tach
+rieng room_fee va fnb_fee thay vi chi co 1 truong total_amount, de
+sau nay de doi soat.
+
+
+Prompt 16:
+Hay ve So do ERD bang Mermaid (erDiagram) dua tren danh sach entity
+da chot, the hien day du cac quan he 1-N va cac truong khoa. Chu
+thich ro quan he giua BOOKING, ORDER, ORDER_DETAIL va MENU_ITEM vi
+day la quan he N-N thong qua bang trung gian ORDER_DETAIL.
+
+
+Prompt 17:
+Kiem tra lai gium toi: quan he giua BOOKING va INVOICE nen la 1-1
+hay 1-N? Neu gia su moi luot dat phong chi xuat 1 hoa don duy nhat
+khi khach check-out thi sua lai cho dung 1-1 trong so do ERD.
+
+
+--- BUOC 7: BO SUNG SO DO LUONG NGHIEP VU (SEQUENCE DIAGRAM) ---
+
+
+Prompt 18:
+De lam ro luong nghiep vu tu luc khach dat phong den luc thanh toan,
+hay ve them 1 So do Sequence (Mermaid sequenceDiagram) mo ta cac buoc:
+khach dat phong online -> he thong kiem tra phong trong -> le tan
+xac nhan check-in -> khach goi mon qua POS -> le tan tong hop va xuat
+hoa don khi khach check-out.
+
+
+--- BUOC 8: TONG HOP THANH TAI LIEU SRS HOAN CHINH ---
+
+
+Prompt 19:
+Bay gio hay tong hop toan bo noi dung da thong nhat o tren (Muc tieu,
+Pham vi, Actor, User Stories, Functional Requirements, Non-functional
+Requirements, So do Use Case, So do ERD, So do Sequence) thanh 1 tai
+lieu SRS hoan chinh, co muc luc, danh so muc ro rang, viet bang tieng
+Viet nhung giu nguyen thuat ngu ky thuat tieng Anh (booking, invoice,
+promotion...). Khong dung emoji hay icon Unicode trong tai lieu.
+
+
+Prompt 20:
+Hay kiem tra lai toan bo tai lieu SRS mot lan nua xem co thieu phan
+nao khong so voi yeu cau ban dau (it nhat 3 module, it nhat 3 actor,
+co so do Use Case va ERD), va lam gon lai phan muc luc cho de theo
+doi.
+
+
+--- BUOC 9: XUAT FILE VA DINH DANG NOP BAI ---
+
+
+Prompt 21:
+Hay render 3 so do Mermaid (Use Case, ERD, Sequence) thanh hinh anh
+PNG chat luong cao, sau do dong goi toan bo noi dung SRS thanh 1 file
+Word (System_Design_SRS.docx) co nhung hinh anh nay vao dung vi tri,
+khong de lai code Mermeid dang text trong file, trinh bay dep, co
+tieu de, bang bieu ro rang, khong co cau mo dau/ket thuc kieu "Here is
+your document" trong noi dung file.
+
+
+Prompt 22:
+Cuoi cung, hay tao gium toi file History_Prompts.txt tong hop lai
+toan bo cac prompt toi da dung tu dau den gio theo dung thu tu, de
+toi nop kem voi file SRS len GitHub.
+
+
+===================================================================
+KET THUC LICH SU PROMPT
+===================================================================
